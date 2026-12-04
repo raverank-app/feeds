@@ -1,1 +1,404 @@
-{"slots":[]}
+{
+  "slots": [
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Stage",
+      "billing": "Lizzy Jane",
+      "start": "14:00",
+      "end": "14:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Stage",
+      "billing": "Izzy Vadim",
+      "start": "14:45",
+      "end": "15:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Stage",
+      "billing": "A Hundred Drums B2B Zen Selekta",
+      "start": "15:35",
+      "end": "16:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Stage",
+      "billing": "Taiki Nulight",
+      "start": "16:35",
+      "end": "17:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Stage",
+      "billing": "Ravenscoon",
+      "start": "17:35",
+      "end": "18:35",
+      "sunset": true
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Stage",
+      "billing": "Hedex",
+      "start": "18:35",
+      "end": "19:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Stage",
+      "billing": "HOL! B2B INFEKT",
+      "start": "19:35",
+      "end": "20:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Stage",
+      "billing": "ALLEYCVT B2B Level Up",
+      "start": "20:35",
+      "end": "21:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Stage",
+      "billing": "Subtronics B2B Crankdat",
+      "start": "21:45",
+      "end": "23:00",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Recordings Stage",
+      "billing": "Seeing Dubble",
+      "start": "14:00",
+      "end": "14:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Recordings Stage",
+      "billing": "Warlord",
+      "start": "14:45",
+      "end": "15:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Recordings Stage",
+      "billing": "SISTO",
+      "start": "15:35",
+      "end": "16:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Recordings Stage",
+      "billing": "HVDES",
+      "start": "16:35",
+      "end": "17:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Recordings Stage",
+      "billing": "Modal Nodes",
+      "start": "18:35",
+      "end": "19:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Recordings Stage",
+      "billing": "TYNAN",
+      "start": "19:35",
+      "end": "20:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-04",
+      "stage": "Cyclops Recordings Stage",
+      "billing": "Nimda B2B Prosecute",
+      "start": "20:35",
+      "end": "21:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Cyclops Stage",
+      "billing": "VICKY B",
+      "start": "14:00",
+      "end": "14:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Cyclops Stage",
+      "billing": "SHOSH",
+      "start": "14:45",
+      "end": "15:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Cyclops Stage",
+      "billing": "Costa",
+      "start": "15:35",
+      "end": "16:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Cyclops Stage",
+      "billing": "AVELLO",
+      "start": "16:35",
+      "end": "17:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Cyclops Stage",
+      "billing": "TroyBoi",
+      "start": "17:35",
+      "end": "18:35",
+      "sunset": true
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Cyclops Stage",
+      "billing": "Doctor P B2B FuntCase",
+      "start": "18:35",
+      "end": "19:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Cyclops Stage",
+      "billing": "Peekaboo",
+      "start": "19:35",
+      "end": "20:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Cyclops Stage",
+      "billing": "RL Grime",
+      "start": "20:35",
+      "end": "21:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Cyclops Stage",
+      "billing": "Subtronics",
+      "start": "21:45",
+      "end": "23:00",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Bassrush Records Stage",
+      "billing": "Lucas Larvenz",
+      "start": "14:00",
+      "end": "14:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Bassrush Records Stage",
+      "billing": "Osyris",
+      "start": "14:45",
+      "end": "15:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Bassrush Records Stage",
+      "billing": "Don Jamal",
+      "start": "15:45",
+      "end": "16:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Bassrush Records Stage",
+      "billing": "sfam",
+      "start": "16:45",
+      "end": "17:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Bassrush Records Stage",
+      "billing": "Blurrd Vzn",
+      "start": "17:45",
+      "end": "18:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Bassrush Records Stage",
+      "billing": "Slang Dogs",
+      "start": "18:45",
+      "end": "19:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Bassrush Records Stage",
+      "billing": "RZRKT B2B Vastive",
+      "start": "19:45",
+      "end": "20:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-05",
+      "stage": "Bassrush Records Stage",
+      "billing": "Reaper",
+      "start": "20:45",
+      "end": "21:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Cyclops Stage",
+      "billing": "Galactic Effect",
+      "start": "13:00",
+      "end": "13:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Cyclops Stage",
+      "billing": "Z3LLA",
+      "start": "13:45",
+      "end": "14:30",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Cyclops Stage",
+      "billing": "sumthin sumthin",
+      "start": "14:30",
+      "end": "15:30",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Cyclops Stage",
+      "billing": "Witching Hour",
+      "start": "15:30",
+      "end": "16:30",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Cyclops Stage",
+      "billing": "Blossom",
+      "start": "16:30",
+      "end": "17:30",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Cyclops Stage",
+      "billing": "Kompany",
+      "start": "17:30",
+      "end": "18:30",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Cyclops Stage",
+      "billing": "Getter",
+      "start": "18:30",
+      "end": "19:30",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Cyclops Stage",
+      "billing": "Seven Lions",
+      "start": "19:35",
+      "end": "20:35",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Cyclops Stage",
+      "billing": "Subtronics",
+      "start": "20:45",
+      "end": "22:00",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Morflo Records Stage",
+      "billing": "Vyhara",
+      "start": "13:45",
+      "end": "14:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Morflo Records Stage",
+      "billing": "Mocha",
+      "start": "14:45",
+      "end": "15:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Morflo Records Stage",
+      "billing": "Daggz",
+      "start": "15:45",
+      "end": "16:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Morflo Records Stage",
+      "billing": "Gardella",
+      "start": "16:45",
+      "end": "17:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Morflo Records Stage",
+      "billing": "Steller",
+      "start": "17:45",
+      "end": "18:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Morflo Records Stage",
+      "billing": "Lumasi",
+      "start": "18:45",
+      "end": "19:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": "Morflo Records Stage",
+      "billing": "Smoakland",
+      "start": "19:45",
+      "end": "20:45",
+      "sunset": false
+    },
+    {
+      "day": "2026-12-06",
+      "stage": null,
+      "billing": "Mlotik",
+      "start": null,
+      "end": null,
+      "sunset": false
+    }
+  ]
+}
